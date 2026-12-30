@@ -1,0 +1,464 @@
+{
+  "update_time": "2026-12-30 13:41:49",
+  "update_date": "2026-12-30",
+  "total_count": 20,
+  "source": "起点中文网·每日畅销榜",
+  "source_url": "https://www.qidian.com/rank/hotsales/",
+  "platform": "qidian",
+  "platform_name": "起点中文网",
+  "tag_stats": {
+    "历史": 6,
+    "都市": 2,
+    "仙侠": 3,
+    "科幻": 1,
+    "悬疑灵异": 1,
+    "游戏": 2,
+    "轻小说": 3,
+    "玄幻": 2
+  },
+  "gender_stats": {
+    "男频": 20
+  },
+  "books": [
+    {
+      "rank": 1,
+      "book_id": "3223937",
+      "book_name": "神话版三国",
+      "author": "坟土荒草",
+      "gender": "男频",
+      "primary_tag": "历史",
+      "secondary_tags": [
+        "秦汉三国"
+      ],
+      "all_tags": [
+        "历史",
+        "秦汉三国"
+      ],
+      "abstract": "陈曦看着将一块数百斤巨石撇出去的士卒，无语望苍天，这真的是东汉末年？吕布单枪匹马凿穿万人部队，这怎么看都不科学。赵子龙真...",
+      "status": "连载中",
+      "word_count": "",
+      "thumb_url": "https://bookcover.yuewen.com/qdbimg/349573/3223937/150.webp",
+      "book_url": "https://www.qidian.com/book/3223937/",
+      "rank_change": null,
+      "history_days": 53
+    },
+    {
+      "rank": 2,
+      "book_id": "1047259146",
+      "book_name": "人在美利坚：我的叔叔堂吉诃德",
+      "author": "喜欢吃圣代",
+      "gender": "男频",
+      "primary_tag": "都市",
+      "secondary_tags": [
+        "异术超能"
+      ],
+      "all_tags": [
+        "都市",
+        "异术超能"
+      ],
+      "abstract": "新书：《我在美国学魔法》已发布---------------------------------【已顺利完本，放心阅读】...",
+      "status": "完结",
+      "word_count": "",
+      "thumb_url": "https://bookcover.yuewen.com/qdbimg/349573/1047259146/150.webp",
+      "book_url": "https://www.qidian.com/book/1047259146/",
+      "rank_change": 41,
+      "history_days": 144
+    },
+    {
+      "rank": 3,
+      "book_id": "1051494950",
+      "book_name": "无人死寂",
+      "author": "滚开",
+      "gender": "男频",
+      "primary_tag": "仙侠",
+      "secondary_tags": [
+        "幻想修仙"
+      ],
+      "all_tags": [
+        "仙侠",
+        "幻想修仙"
+      ],
+      "abstract": "一个疯狂的世界。一个扭曲的天地。万物死寂即将到来。面对注定不变的天命定数，面对层层涌来之劫难，觉醒宿慧的我，带着手背上莫...",
+      "status": "连载中",
+      "word_count": "",
+      "thumb_url": "https://bookcover.yuewen.com/qdbimg/349573/1051494950/150.webp",
+      "book_url": "https://www.qidian.com/book/1051494950/",
+      "rank_change": 38,
+      "history_days": 21
+    },
+    {
+      "rank": 4,
+      "book_id": "1010400217",
+      "book_name": "黎明之剑",
+      "author": "远瞳",
+      "gender": "男频",
+      "primary_tag": "科幻",
+      "secondary_tags": [
+        "时空穿梭"
+      ],
+      "all_tags": [
+        "科幻",
+        "时空穿梭"
+      ],
+      "abstract": "高文穿越了，但穿越的时候稍微出了点问题。在某个异界大陆上空飘了十几万年之后，他觉得自己可能需要一具身体才算是成为一个完整...",
+      "status": "完结",
+      "word_count": "",
+      "thumb_url": "https://bookcover.yuewen.com/qdbimg/349573/1010400217/150.webp",
+      "book_url": "https://www.qidian.com/book/1010400217/",
+      "rank_change": null,
+      "history_days": 13
+    },
+    {
+      "rank": 5,
+      "book_id": "107580",
+      "book_name": "凡人修仙传",
+      "author": "忘语",
+      "gender": "男频",
+      "primary_tag": "仙侠",
+      "secondary_tags": [
+        "幻想修仙"
+      ],
+      "all_tags": [
+        "仙侠",
+        "幻想修仙"
+      ],
+      "abstract": "一个普通山村小子，偶然下进入到当地江湖小门派，成了一名记名弟子。他以这样身份，如何在门派中立足,如何以平庸的资质进入到修...",
+      "status": "完结",
+      "word_count": "",
+      "thumb_url": "https://bookcover.yuewen.com/qdbimg/349573/107580/150.webp",
+      "book_url": "https://www.qidian.com/book/107580/",
+      "rank_change": null,
+      "history_days": 194
+    },
+    {
+      "rank": 6,
+      "book_id": "1038356866",
+      "book_name": "噩梦使徒",
+      "author": "温柔劝睡师",
+      "gender": "男频",
+      "primary_tag": "悬疑灵异",
+      "secondary_tags": [
+        "规则怪谈"
+      ],
+      "all_tags": [
+        "悬疑灵异",
+        "规则怪谈"
+      ],
+      "abstract": "“我市医院发生一起恶性事件，一名患者劫持医护人员，正在与警方对峙......”杨逍关闭电视机，下一秒，一通电话打了过来，...",
+      "status": "连载中",
+      "word_count": "",
+      "thumb_url": "https://bookcover.yuewen.com/qdbimg/349573/1038356866/150.webp",
+      "book_url": "https://www.qidian.com/book/1038356866/",
+      "rank_change": null,
+      "history_days": 11
+    },
+    {
+      "rank": 7,
+      "book_id": "1009480992",
+      "book_name": "超神机械师",
+      "author": "齐佩甲",
+      "gender": "男频",
+      "primary_tag": "游戏",
+      "secondary_tags": [
+        "游戏异界"
+      ],
+      "all_tags": [
+        "游戏",
+        "游戏异界"
+      ],
+      "abstract": "韩萧，《星海》骨灰级代练，被来自东（zuo）方(zhe)的神秘力量扔进穿越大军，携带玩家面板变成NPC，回到《星海》公测...",
+      "status": "完结",
+      "word_count": "",
+      "thumb_url": "https://bookcover.yuewen.com/qdbimg/349573/1009480992/150.webp",
+      "book_url": "https://www.qidian.com/book/1009480992/",
+      "rank_change": null,
+      "history_days": 9
+    },
+    {
+      "rank": 8,
+      "book_id": "1050342614",
+      "book_name": "浊世游戏",
+      "author": "不落鱼",
+      "gender": "男频",
+      "primary_tag": "游戏",
+      "secondary_tags": [
+        "游戏异界"
+      ],
+      "all_tags": [
+        "游戏",
+        "游戏异界"
+      ],
+      "abstract": "姜明穿越而来，为谋求生计加入游戏工作室，成为《浊世》游戏的玩家。然而当姜明戴上游戏头盔的那一刻，他意识到这并非游戏，而是...",
+      "status": "连载中",
+      "word_count": "",
+      "thumb_url": "https://bookcover.yuewen.com/qdbimg/349573/1050342614/150.webp",
+      "book_url": "https://www.qidian.com/book/1050342614/",
+      "rank_change": 32,
+      "history_days": 20
+    },
+    {
+      "rank": 9,
+      "book_id": "1048675924",
+      "book_name": "尸祸一六四四",
+      "author": "稚嫩小菠萝",
+      "gender": "男频",
+      "primary_tag": "历史",
+      "secondary_tags": [
+        "架空历史"
+      ],
+      "all_tags": [
+        "历史",
+        "架空历史"
+      ],
+      "abstract": "崇祯十五年，流星落开封，死人食生人。顺军怖之，决马家口灌开封，而祸水横流。两年后，14岁的初二学生王之明来到明末乱世，却...",
+      "status": "连载中",
+      "word_count": "",
+      "thumb_url": "https://bookcover.yuewen.com/qdbimg/349573/1048675924/150.webp",
+      "book_url": "https://www.qidian.com/book/1048675924/",
+      "rank_change": 33,
+      "history_days": 8
+    },
+    {
+      "rank": 10,
+      "book_id": "1047634306",
+      "book_name": "白衣卿相",
+      "author": "王梓钧",
+      "gender": "男频",
+      "primary_tag": "历史",
+      "secondary_tags": [
+        "两宋元明"
+      ],
+      "all_tags": [
+        "历史",
+        "两宋元明"
+      ],
+      "abstract": "一袭白衣入汴梁，半生卿相定乾坤。",
+      "status": "连载中",
+      "word_count": "",
+      "thumb_url": "https://bookcover.yuewen.com/qdbimg/349573/1047634306/150.webp",
+      "book_url": "https://www.qidian.com/book/1047634306/",
+      "rank_change": 37,
+      "history_days": 108
+    },
+    {
+      "rank": 11,
+      "book_id": "1048654519",
+      "book_name": "大唐贞观逆孙：请陛下称太子！",
+      "author": "盒子里的鸽",
+      "gender": "男频",
+      "primary_tag": "历史",
+      "secondary_tags": [
+        "两晋隋唐"
+      ],
+      "all_tags": [
+        "历史",
+        "两晋隋唐"
+      ],
+      "abstract": "【不正经历史文】【杜绝穿越当狗】【一时疯批一时爽一直疯批一直爽】穿越大唐贞观必抱李二大腿？李象偏不！和李世民提玄武门纯属...",
+      "status": "连载中",
+      "word_count": "",
+      "thumb_url": "https://bookcover.yuewen.com/qdbimg/349573/1048654519/150.webp",
+      "book_url": "https://www.qidian.com/book/1048654519/",
+      "rank_change": null,
+      "history_days": 4
+    },
+    {
+      "rank": 12,
+      "book_id": "1039931006",
+      "book_name": "夺嫡在嘉靖朝",
+      "author": "夜星月语",
+      "gender": "男频",
+      "primary_tag": "历史",
+      "secondary_tags": [
+        "两宋元明"
+      ],
+      "all_tags": [
+        "历史",
+        "两宋元明"
+      ],
+      "abstract": "大明嘉靖二十八年，太子薨，储位空缺，裕景之争，牵扯着无数人的生死荣辱。一边是裕王朱载坖，占长幼之序，拥清流满朝，以祖制为...",
+      "status": "连载中",
+      "word_count": "",
+      "thumb_url": "https://bookcover.yuewen.com/qdbimg/349573/1039931006/150.webp",
+      "book_url": "https://www.qidian.com/book/1039931006/",
+      "rank_change": 27,
+      "history_days": 88
+    },
+    {
+      "rank": 13,
+      "book_id": "1044750637",
+      "book_name": "北望江山",
+      "author": "孤独麦客",
+      "gender": "男频",
+      "primary_tag": "历史",
+      "secondary_tags": [
+        "两宋元明"
+      ],
+      "all_tags": [
+        "历史",
+        "两宋元明"
+      ],
+      "abstract": "现代人来到元朝末年，各种意义上艰难挣扎的故事。",
+      "status": "连载中",
+      "word_count": "",
+      "thumb_url": "https://bookcover.yuewen.com/qdbimg/349573/1044750637/150.webp",
+      "book_url": "https://www.qidian.com/book/1044750637/",
+      "rank_change": 33,
+      "history_days": 164
+    },
+    {
+      "rank": 14,
+      "book_id": "1050317496",
+      "book_name": "异常病理科",
+      "author": "给您添蘑菇啦",
+      "gender": "男频",
+      "primary_tag": "都市",
+      "secondary_tags": [
+        "都市生活"
+      ],
+      "all_tags": [
+        "都市",
+        "都市生活"
+      ],
+      "abstract": "“恭喜，你不是脑癌。”“太好了！！可……我为什么会冒出来陌生的记忆啊？”“看到这里了么，你70%的大脑已经被这玩意儿替代...",
+      "status": "连载中",
+      "word_count": "",
+      "thumb_url": "https://bookcover.yuewen.com/qdbimg/349573/1050317496/150.webp",
+      "book_url": "https://www.qidian.com/book/1050317496/",
+      "rank_change": null,
+      "history_days": 11
+    },
+    {
+      "rank": 15,
+      "book_id": "1048302379",
+      "book_name": "诳言法师的十三试炼",
+      "author": "王子2326",
+      "gender": "男频",
+      "primary_tag": "轻小说",
+      "secondary_tags": [
+        "原生幻想"
+      ],
+      "all_tags": [
+        "轻小说",
+        "原生幻想"
+      ],
+      "abstract": "【90%的校园生活是恋爱喜剧，剩下10%是英雄传奇！】1.厚颜仿冒仙人后裔2.请邪恶组织大吃一斤3.于光天化日之下展露神...",
+      "status": "连载中",
+      "word_count": "",
+      "thumb_url": "https://bookcover.yuewen.com/qdbimg/349573/1048302379/150.webp",
+      "book_url": "https://www.qidian.com/book/1048302379/",
+      "rank_change": null,
+      "history_days": 18
+    },
+    {
+      "rank": 16,
+      "book_id": "1050945617",
+      "book_name": "异界法师也要参加进化游戏",
+      "author": "切开的柠檬",
+      "gender": "男频",
+      "primary_tag": "玄幻",
+      "secondary_tags": [
+        "异世大陆"
+      ],
+      "all_tags": [
+        "玄幻",
+        "异世大陆"
+      ],
+      "abstract": "穿越到法师世界十九年，正在为中级学徒考核发愁的罗南，突然收到了蓝星进化游戏的通知，成了一名光荣的玩家。人都穿越了，老家的...",
+      "status": "连载中",
+      "word_count": "",
+      "thumb_url": "https://bookcover.yuewen.com/qdbimg/349573/1050945617/150.webp",
+      "book_url": "https://www.qidian.com/book/1050945617/",
+      "rank_change": 33,
+      "history_days": 13
+    },
+    {
+      "rank": 17,
+      "book_id": "1047882236",
+      "book_name": "谁说我不是正经冒险者",
+      "author": "NK狐NK",
+      "gender": "男频",
+      "primary_tag": "轻小说",
+      "secondary_tags": [
+        "原生幻想"
+      ],
+      "all_tags": [
+        "轻小说",
+        "原生幻想"
+      ],
+      "abstract": "穿越到充斥着巨龙、精灵与冒险者的奇幻世界，兰斯给自己定下了三条铁律：热闹不凑，闲事不管，天黑不出门。……没想到穿越几个月...",
+      "status": "连载中",
+      "word_count": "",
+      "thumb_url": "https://bookcover.yuewen.com/qdbimg/349573/1047882236/150.webp",
+      "book_url": "https://www.qidian.com/book/1047882236/",
+      "rank_change": null,
+      "history_days": 94
+    },
+    {
+      "rank": 18,
+      "book_id": "1045929618",
+      "book_name": "从魔法少女开始独断万古",
+      "author": "绿茶藨子",
+      "gender": "男频",
+      "primary_tag": "轻小说",
+      "secondary_tags": [
+        "原生幻想"
+      ],
+      "all_tags": [
+        "轻小说",
+        "原生幻想"
+      ],
+      "abstract": "十年网文老书虫，江思和其他人不一样，他对自己也能踏出一条修真大道始终深信不疑。以各路网文前辈为目标，不断的寻找踏上修真大...",
+      "status": "完结",
+      "word_count": "",
+      "thumb_url": "https://bookcover.yuewen.com/qdbimg/349573/1045929618/150.webp",
+      "book_url": "https://www.qidian.com/book/1045929618/",
+      "rank_change": 30,
+      "history_days": 46
+    },
+    {
+      "rank": 19,
+      "book_id": "1735921",
+      "book_name": "遮天",
+      "author": "辰东",
+      "gender": "男频",
+      "primary_tag": "仙侠",
+      "secondary_tags": [
+        "修真文明"
+      ],
+      "all_tags": [
+        "仙侠",
+        "修真文明"
+      ],
+      "abstract": "遮天动画，每周三10:00腾讯视频火热播出，VIP抢先看两集；叶凡、女帝、无始等将以立体的形式和你相见，等你一起来看。冰...",
+      "status": "完结",
+      "word_count": "",
+      "thumb_url": "https://bookcover.yuewen.com/qdbimg/349573/1735921/150.webp",
+      "book_url": "https://www.qidian.com/book/1735921/",
+      "rank_change": null,
+      "history_days": 8
+    },
+    {
+      "rank": 20,
+      "book_id": "1048675282",
+      "book_name": "这个武圣太谨慎了",
+      "author": "九灯和善",
+      "gender": "男频",
+      "primary_tag": "玄幻",
+      "secondary_tags": [
+        "东方玄幻"
+      ],
+      "all_tags": [
+        "玄幻",
+        "东方玄幻"
+      ],
+      "abstract": "【防御性出手】【出手必碾压】【杀伐果断】【人情世故】“我真不惹事，只是防御性先下手为强。”穿越到武道世界普通少年身上的林...",
+      "status": "连载中",
+      "word_count": "",
+      "thumb_url": "https://bookcover.yuewen.com/qdbimg/349573/1048675282/150.webp",
+      "book_url": "https://www.qidian.com/book/1048675282/",
+      "rank_change": null,
+      "history_days": 155
+    }
+  ]
+}
